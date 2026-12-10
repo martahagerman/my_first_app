@@ -19,9 +19,9 @@ fig = px.bar(data_frame=summary_df,y='Outcome',x='Percentage', title = "Summary 
 app = Dash()
 app.layout = [
     html.Div(children=[
-        html.Img(src="https://images.seeklogo.com/logo-png/43/2/uk-coat-of-arms-minimal-logo-png_seeklogo-431122.png",style={"width": "100px","height":"100px","display": "inline-block"}),
-        html.H1("ExCo Dashboard", style={"display": "inline-block"}),
-    ], style={'background-color': 'grey', 'height': "100px"}),
+        html.Img(src="https://images.seeklogo.com/logo-png/43/2/uk-coat-of-arms-minimal-logo-png_seeklogo-431122.png",style={"width": "100px","height":"100px"}),
+        html.H1("ExCo Dashboard", style={"fontFamily":"Arial", "color":"white"}),
+    ], style={'background-color': 'grey', 'height': "100px", 'display': 'flex', 'align-items': 'flex-start'}),
     dcc.Graph(figure=fig)
 ]
 
