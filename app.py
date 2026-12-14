@@ -23,7 +23,8 @@ app.layout = html.Div([
                      [
                               html.Img(src="https://images.seeklogo.com/logo-png/43/2/uk-coat-of-arms-minimal-logo-png_seeklogo-431122.png", style={"width": "50px","margin-left":"10px"}),
                               html.H6("Defra", style={"fontFamily":"Arial", "color":"#E6E6E6", "margin-left":"20px"}),
-                              html.H3(" ExCo Dashboard", style={"fontFamily":"Arial", "color":"white","margin-left":"20px"}),
+                              html.H3("ExCo Dashboard", style={"fontFamily":"Arial", "color":"white","margin-left":"20px"}),
+                              html.H4("OFFICIAL", style={"fontFamily":"Arial", "color":"white", "position":"absolute","left":"45%"})
                      ],
                      style={'display':'flex','align-items': 'center','background-color': '#3D3D3D'}
                     ),
